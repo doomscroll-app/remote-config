@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "queryIds": {
+    "Bookmarks": "RV1g3b8n_SGOHwkqKYSCFw",
+    "TweetDetail": "_NvJCnIjOW__EP5-RF197A",
+    "Viewer": "u4ni7JqpqdAQxWQfkLsdUQ"
+  },
+  "riskProfiles": {
+    "cautious": {
+      "delayMinMs": 3000,
+      "delayMaxMs": 4500
+    },
+    "balanced": {
+      "delayMinMs": 1500,
+      "delayMaxMs": 2500
+    },
+    "brisk": {
+      "delayMinMs": 800,
+      "delayMaxMs": 1200
+    },
+    "rapid": {
+      "delayMinMs": 300,
+      "delayMaxMs": 600
+    },
+    "maximum": {
+      "delayMinMs": 0,
+      "delayMaxMs": 0
+    }
+  },
+  "killSwitches": {
+    "bookmarksImport": false,
+    "enrichment": false,
+    "autoSync": false
+  },
+  "message": null
+}
